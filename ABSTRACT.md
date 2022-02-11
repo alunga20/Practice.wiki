@@ -1,8 +1,0 @@
-**Background**: Meningitis is an old found disease, it is an inflammation of the fluids and membranes surrounding the brain and the spinal cord of a human. Only in the 19th century some of the organisms (bacteria) that could cause such disease were found such as; Streptococcus pneumonia, Neisseria meningitidis, and Haemophilus influenzae. 
-
-**Aims**: At present, many researchers are attempting to determine which adjunctive treatments can improve the mortality rate in this disease, as antibiotics alone are often not enough to cure the patient. Through this study we aim to perform silico screening and docking of alkaloids against pathogenic proteins of bacterial meningitis for its treatment against multiple targets using computational approaches. 
-
-**Main methods**: A list of alkaloids has been collected, data tabulated, including the plants they were derived from, the nature of their biological activity, and their canonical smiles. We are going to identify druggable and priority protein targets among the 37 pathogens of bacterial meningitis and identify their active sites and residues using CASTp, and prankweb. We are going to use some carefully chosen proteins; ribH, rro3, fabH, fabZ, and others to perform the docking and reach our goal.
-
-**Key findings**: While performing the docking, Lactucopicrin and Myristicin were found to have the best scores. However, most of our alkaloids showed good results while being docked, which means the docking went well. 
-Significance: When the retrieved alkaloids were docked to the 1ZIS receptor, good results were shown for the docking. Lactucopicrin and Myristicin are the best and the most possible to become a drug to treat Meningitis disease. 
